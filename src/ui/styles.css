@@ -929,7 +929,7 @@ button.hud-portrait:active {
   position: relative;
   border: 3.5px solid var(--mint-rim);
   border-radius: 14px;
-  min-height: 40px;
+  min-height: 44px;
   padding: 7px 26px;
   font: inherit;
   font-size: 15px;
